@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="294" viewBox="0 0 912 294" role="img" aria-labelledby="heading details">
+  <title id="heading">Registration defect detection at three times the closure standard deviation</title>
+  <desc id="details">AUROC estimates and bootstrap intervals at the preregistered limit. SBF ROI 1 scored 0.890, SBF ROI 2 scored 0.881, and FIB-SEM scored 0.666. No point estimate reached 0.900.</desc>
+  <!-- Source: GLR level 3.0 in e7_results.txt, e8_results.txt and e9_results.txt. -->
+  <rect width="912" height="294" rx="8" fill="#101d2a"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="30" y="46" font-weight="bold" font-size="26" fill="#f3f6fa">Defect detection at 3× closure σ</text>
+    <text x="875" y="46" text-anchor="end" fill="#b9c9dc" font-size="19">AUROC</text>
+    <path d="M30 66H880" stroke="#394857"/>
+    <g font-size="17" text-anchor="middle" fill="#b8c5d4">
+      <path d="M175 90V244" stroke="#344555"/>
+      <text x="175" y="270">0.5</text>
+      <path d="M291 90V244" stroke="#344555"/>
+      <text x="291" y="270">0.6</text>
+      <path d="M407 90V244" stroke="#344555"/>
+      <text x="407" y="270">0.7</text>
+      <path d="M523 90V244" stroke="#344555"/>
+      <text x="523" y="270">0.8</text>
+      <path d="M639 90V244" stroke="#ffbf69" stroke-dasharray="6 5" stroke-width="2"/>
+      <text x="639" y="270" fill="#ffbf69">0.9</text>
+      <path d="M755 90V244" stroke="#344555"/>
+      <text x="755" y="270">1.0</text>
+    </g>
+    <text x="639" y="89" text-anchor="middle" fill="#ffbf69" font-size="16">target</text>
+    <g fill="#63d6e8">
+      <text x="30" y="123" font-size="21" fill="#edf3fb">SBF ROI 1</text>
+      <path d="M563.6 116H683.08 M563.6 108v16 M683.08 108v16" stroke="#63d6e8" stroke-width="3"/>
+      <circle cx="627.4" cy="116" r="8" stroke="#101d2a" stroke-width="2"/>
+      <text x="875" y="124" font-size="23" font-weight="bold" text-anchor="end">0.890</text>
+    </g>
+    <g fill="#94a4ff">
+      <text x="30" y="177" font-size="21" fill="#edf3fb">SBF ROI 2</text>
+      <path d="M560.12 170H666.84 M560.12 162v16 M666.84 162v16" stroke="#94a4ff" stroke-width="3"/>
+      <circle cx="616.96" cy="170" r="8" stroke="#101d2a" stroke-width="2"/>
+      <text x="875" y="178" font-size="23" font-weight="bold" text-anchor="end">0.881</text>
+    </g>
+    <g fill="#6de3b8">
+      <text x="30" y="231" font-size="21" fill="#edf3fb">FIB-SEM</text>
+      <path d="M310.72 224H422.08 M310.72 216v16 M422.08 216v16" stroke="#6de3b8" stroke-width="3"/>
+      <circle cx="367.56" cy="224" r="8" stroke="#101d2a" stroke-width="2"/>
+      <text x="875" y="232" font-size="23" font-weight="bold" text-anchor="end">0.666</text>
+    </g>
+  </g>
+</svg>
